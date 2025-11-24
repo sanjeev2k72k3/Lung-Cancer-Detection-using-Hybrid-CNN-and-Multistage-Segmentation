@@ -1,0 +1,13 @@
+tensorflow>=2.10
+numpy>=1.23
+pandas>=1.5
+scikit-learn>=1.2
+scipy>=1.10
+matplotlib>=3.7
+seaborn>=0.12
+scikit-image>=0.20
+opencv-python>=4.8
+joblib>=1.2
+jupyterlab>=4.0
+google-colab>=1.0
+
